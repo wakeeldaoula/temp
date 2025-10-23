@@ -1,0 +1,10 @@
+all: calculator operation
+
+calculator: calculator.c
+	gcc calculator.c -o calculator
+
+operation: operation.c
+	gcc operation.c -o operation
+
+clean:
+	rm -f calculator operation
